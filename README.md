@@ -12,6 +12,8 @@ Espaço para a divulgação de vagas para desenvolvedores via _issues_ do Github
 
 Vagas disponíveis em https://github.com/web3br/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/web3br/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ### Cadastrando uma vaga
 
 1. Abra uma **issue** e, no título desta _issue_, coloque o nome da cidade entre colchetes seguido do nome da vaga e nome da empresa.
